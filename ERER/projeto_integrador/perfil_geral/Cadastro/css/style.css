@@ -1,0 +1,105 @@
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #C9723C;
+            font-family: "Oswald", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: sandybrown;
+            max-width: 700px;
+            width: 100%;
+            padding: 2rem 1.8rem;
+            border-radius: 32px;
+            align-items: center;
+            margin-top: 150px;
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #1e1e2f;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .grupo1 {
+            margin-bottom: 20px;
+            font-size: 18px;
+         }
+
+        .exemplo1 {
+            width: 380px;
+            height: 50px;
+            background-color: #fff;
+            border-radius: 40px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: left;
+            color: #9aa4bf;
+            padding: 10px;
+            width: 100%;
+        }
+
+        .exemplo2 {
+            width: 380px;
+            height: 50px;
+            background-color: #fff;
+            border-radius: 40px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: left;
+            color: #9aa4bf;
+            padding: 10px;
+            width: 100%;
+        }
+
+        .exemplo3 {
+            width: 380px;
+            height: 50px;
+            background-color: #fff;
+            border-radius: 40px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: left;
+            color: #9aa4bf;
+            padding: 10px;
+            width: 100%;
+        }
+
+        p {
+            font-weight: 600;
+            color: black;
+        }
+
+        button {
+            background-color: #C9723C;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 14px;
+            font-size: 1.1rem;
+            border-radius: 40px;
+            margin-top: 12px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #000;
+            margin-top: 1.8rem;
+        }
+
+        .botao {
+            cursor: pointer;
+        }
